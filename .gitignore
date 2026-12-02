@@ -1,0 +1,15 @@
+# Raw WCHQ data and derived outputs (MUST NOT be committed)
+*.xlsx
+*.xls
+*.csv
+*.docx
+*.pdf
+analysis_outputs/
+analysis_results/
+
+# Python / OS artifacts
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+venv/
