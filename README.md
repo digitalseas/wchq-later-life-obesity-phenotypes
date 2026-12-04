@@ -3,7 +3,6 @@
 Analysis scripts supporting the manuscript:
 
 > **Declining prevalence, rising complexity: later-life obesity phenotypes and implications for community chronic disease surveillance and prevention**
-> Robert Frediani, Jake Luo, Jennifer T. Fink, Delaney Stelsel
 
 ## Data Availability
 
@@ -14,8 +13,8 @@ Analysis scripts supporting the manuscript:
 | File | Description |
 | --- | --- |
 | `publishable_analysis.py` | Core data-loading pipeline, WCHQ small-cell suppression residual-allocation imputation (`derive_metric_for_row`), Cochran–Armitage trend test implementation, and full exploratory/geographic analysis pipeline. |
-| `rob_top_questions_analysis.py` | Primary manuscript statistical analysis: condition coupling (Q1), age-related obesity phenotype shift (Q2), age × ZIP-classification risk tiers (Q3), and Woolf log-scale odds ratios with 95% confidence intervals. |
-| `reproduce_supplementary_tables.py` | Standalone script reproducing Supplementary Table S1 (2022–2024 primary pooled counts), Supplementary Table S2 (2022–2025 sensitivity analysis including incomplete 2025 data), and the 2024 single-year sensitivity analysis (unique patients within a calendar year), plus suppression audit counts. |
+| `primary_phenotype_analysis.py` | Primary manuscript statistical analysis: condition coupling (Q1), age-related obesity phenotype shift (Q2), age × ZIP-classification risk tiers (Q3), and Woolf log-scale odds ratios with 95% confidence intervals. |
+| `reproduce_supplementary_tables.py` | Standalone script reproducing Supplementary Table S1 (2022–2024 primary pooled counts), Supplementary Table S2 (2022–2025 sensitivity analysis including incomplete 2025 data), and Supplementary Table S3 (2024 single-year sensitivity analysis eliminating multi-year repeat observations), plus suppression audit counts. |
 | `requirements.txt` | Exact Python package versions used for the manuscript analysis. |
 
 ## Statistical Methods Summary
@@ -45,7 +44,7 @@ Analyses for the manuscript were run using:
    - `WCHQ Obesity Data by ZIP (1).xlsx`
 3. Run the primary analysis and supplementary table reproduction scripts:
    ```bash
-   python rob_top_questions_analysis.py
+   python primary_phenotype_analysis.py
    python reproduce_supplementary_tables.py
    ```
    Outputs are written locally to `analysis_outputs/` (excluded from version control via `.gitignore`).

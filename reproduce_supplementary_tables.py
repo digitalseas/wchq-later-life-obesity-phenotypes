@@ -3,7 +3,6 @@
 Manuscript:
     "Declining prevalence, rising complexity: later-life obesity phenotypes and
     implications for community chronic disease surveillance and prevention"
-    Robert Frediani, Jake Luo, Jennifer T. Fink, Delaney Stelsel
 
 Usage:
     Place the WCHQ source workbooks in the repository root (or pass --comorbidity-file)
@@ -35,7 +34,7 @@ from publishable_analysis import (
     summarize_comorbidity,
     zip_classification_map_from_bmi,
 )
-from rob_top_questions_analysis import add_condition_coupling, add_risk_tiers, odds_ratio_test
+from primary_phenotype_analysis import add_condition_coupling, add_risk_tiers, odds_ratio_test
 
 BASE_METRICS = [
     "obesity_only",
